@@ -1,0 +1,55 @@
+path: /content/work_r2/yolo/R2_mix
+train: images/train
+val: images/val
+nc: 50
+names:
+  0: g53ktwtqo6v
+  1: 96riulz0zvo
+  2: skemv4dvxc7
+  3: xvoincbmb42
+  4: o4crg3ag82w
+  5: jww9d410omp
+  6: 069wa24mde3
+  7: 4sptj80bvcz
+  8: ci914dy70uq
+  9: y9apdit2y41
+  10: p55s511cysh
+  11: jawayrw5297
+  12: ffx0247nfiw
+  13: z7nu4z33dso
+  14: e6t3x2t65v4
+  15: zgybjlga9ti
+  16: 9low6xa8q8c
+  17: sexxkfu6417
+  18: 5ybyfcxlqmt
+  19: mk6ikfy1yt2
+  20: jy6hz4dfl2n
+  21: bb86sjpmpbo
+  22: j6yvz6udoms
+  23: 62q5gbazvqv
+  24: 08pke08qywd
+  25: tmxh1pmfl4h
+  26: qc8qjxp16ky
+  27: e0l0hksz3i4
+  28: o1f7fks8if4
+  29: uap2j6grlou
+  30: 7atm69k3k6b
+  31: zflqspaebtj
+  32: 7q807tg29z1
+  33: 0xq5xwqzlqi
+  34: dfzxrgen544
+  35: uii00hgkkgd
+  36: hdpd4nlr50q
+  37: 8z2zt9zkg4k
+  38: xfdczzfvtj8
+  39: 4dtt47fsl6x
+  40: krd64jrnct8
+  41: s86rk5iw2u2
+  42: y6hspgof3xh
+  43: zx3bz1jtcfi
+  44: fneh2j6ci3h
+  45: wq33yugta29
+  46: p8fy1lab7qj
+  47: 7kjpnprzgx5
+  48: 2tuo5np9wei
+  49: 34ui4l7npjz

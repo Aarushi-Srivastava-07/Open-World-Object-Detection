@@ -1,0 +1,39 @@
+# Round 1 tuned unknown config; new classes checked on Round 2 val (src/round2.py tune)
+conf_min: 0.01
+nms_iou: 0.6
+max_det: 1000
+agnostic_nms: false
+unk_lo: 0.1
+unk_hi: 0.3
+keep_below_known: true
+max_rows: 1000
+unk_exclude_classes:
+- 28
+- 29
+- 40
+- 41
+- 42
+- 43
+- 44
+- 45
+- 46
+- 47
+- 48
+- 49
+unk_min_size: 0.0
+unk_max_size: 42.1
+unk_nms_iou: 0.3
+unk_known_iou: 1.0
+unk_topk: 0
+low_conf_classes:
+- 40
+- 41
+- 42
+- 43
+- 44
+- 45
+- 46
+- 47
+- 48
+- 49
+low_conf_min: 0.001

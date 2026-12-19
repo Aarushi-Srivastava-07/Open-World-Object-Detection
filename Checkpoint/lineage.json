@@ -1,0 +1,8 @@
+{
+ "r1_checkpoint": "/content/r1_checkpoint/final_model.pt",
+ "r1_md5": "54764db8be97193eab6fda897afd32cd",
+ "nc": 50,
+ "r2_model_md5": "5e880b4b463507c7e88d468a933e5b24",
+ "submission_md5": "bf19b71abfe31d796c16ea5f4f35670c",
+ "trained_from": "Round 1 checkpoint (copy, md5 above); slots 40-49 = Round 2 new labels"
+}

@@ -1,0 +1,6 @@
+ultralytics==8.4.220
+opencv-python-headless==4.14.0.94  # = Kaggle cv2 4.14.0; JPEG q95 round-trip verified pixel-exact
+numpy
+PyYAML
+psutil
+torch

@@ -1,0 +1,16 @@
+# Inference config, tuned by src/score.py on A_pu val (OE 5.63 -> 21.48). See src/owod.py:to_rows.
+conf_min: 0.01        # predict threshold
+nms_iou: 0.6
+max_det: 1000
+agnostic_nms: false
+unk_lo: 0.1           # max class score in [unk_lo, unk_hi) -> "unknown"
+unk_hi: 0.3
+keep_below_known: true  # scores < unk_lo stay as low-score known boxes
+max_rows: 1000        # per image, knowns first, then unknowns
+# unknown post-processing
+unk_exclude_classes: [28, 29]  # in-band boxes of these dense classes stay known
+unk_min_size: 0.0     # min sqrt(area) px of an unknown (0 = off)
+unk_max_size: 42.1    # max sqrt(area) px of an unknown (0 = off)
+unk_nms_iou: 0.3      # class-agnostic NMS among unknowns (1.0 = off)
+unk_known_iou: 1.0    # drop unknown overlapping any kept known at IoU > this (1.0 = off)
+unk_topk: 0           # top-k unknowns per image (0 = off)
